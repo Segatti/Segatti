@@ -110,21 +110,17 @@ Bacharelado em Engenharia, Computer Engineering — jul. 2016 – dez. 2021
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Segatti&show_icons=true&theme=dracula&count_private=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Segatti&layout=compact&theme=dracula)
+![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Segatti&show_icons=true&theme=dracula&count_private=true)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=Segatti&layout=compact&theme=dracula)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Segatti&theme=dracula)
+![GitHub Streak](https://streak-stats.demolab.com/?user=Segatti&theme=dracula)
 
 | [![GitHub Commits](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Segatti&theme=dracula&utcOffset=-3)](https://github.com/vn7n24fzkq/github-profile-summary-cards) | [![GitHub Details](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Segatti&theme=dracula)](https://github.com/vn7n24fzkq/github-profile-summary-cards) |
 | ----------- | ----------- |
 
 </div>
 
-## 🏆 Troféus
-
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Segatti&row=1&column=6&theme=dracula&margin-w=15&margin-h=15"/>
-</div>
+<!-- Troféus removidos em 2026-12-09: github-profile-trophy.vercel.app retornava 504 e o link aparecia quebrado. -->
 
 ## 📈 Contribuições
 
